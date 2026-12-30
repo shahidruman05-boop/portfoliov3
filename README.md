@@ -44,12 +44,3 @@ assets/icons/                  technology logos for the Skills page
 reports/                       project reports (PDF)
 ```
 
-## Changing things
-
-- **Colours:** the two blocks at the top of `assets/css/style.css` hold every colour for light and dark mode.
-- **Text:** each page is ordinary HTML; edit the words directly.
-- **Photo:** replace `assets/img/portrait.jpg` with a square image of the same name.
-
-## Credits
-
-Technology logos on the Skills page come from the [Devicon](https://devicon.dev) icon set (MIT licence). Each logo is a trademark of its owner and is used only to name the technology.
